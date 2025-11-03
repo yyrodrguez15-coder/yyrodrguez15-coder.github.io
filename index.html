@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Huerta Escolar Francisco Arango</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('fondo.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #222;
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 2.2em;
+    margin-top: 30px;
+    background: linear-gradient(90deg, #ff5f6d, #ffc371, #00c9ff, #92fe9d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: colorMove 5s infinite alternate;
+  }
+
+  h2 {
+    text-align: center;
+    color: #333;
+    font-weight: normal;
+    margin-bottom: 20px;
+  }
+
+  @keyframes colorMove {
+    0% { filter: hue-rotate(0deg); }
+    100% { filter: hue-rotate(360deg); }
+  }
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+  }
+
+  /* Lightbox */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 50;
+  }
+
+  .lightbox img {
+    max-width: 90%;
+    max-height: 80%;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.5);
+  }
+
+  .close {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 28px;
+    color: #fff;
+    background: rgba(0,0,0,0.5);
+    border-radius: 50%;
+    padding: 5px 12px;
+    cursor: pointer;
+  }
+
+  @media (max-width: 480px) {
+    h1 { font-size: 1.6em; margin-top: 20px; }
+    .gallery img { height: 120px; }
+  }
+</style>
+</head>
+<body>
+
+<h1>🌻 Proyecto de Huerta Escolar 🌿</h1>
+<h2>Institución Educativa Francisco Arango</h2>
+<p style="max-width:800px; margin:20px auto; text-align:justify; background:rgba(255,255,255,0.8); padding:15px; border-radius:10px;">
+  El <strong>Proyecto de Huerta Escolar</strong> nace como una iniciativa educativa y ecológica que busca enseñar a los estudiantes la importancia de cultivar sus propios alimentos y cuidar el entorno natural. En este espacio, los participantes aprenden sobre siembra, compostaje, reciclaje y aprovechamiento sostenible de los recursos. Además de fortalecer los lazos comunitarios, la huerta se convierte en un aula viva donde se promueve la conciencia ambiental, la alimentación saludable y el respeto por la tierra.
+</p>
+
+<div class="gallery">
+  <img src="img1.jpeg" alt="Huerta 1">
+  <img src="img2.jpeg" alt="Huerta 2">
+  <img src="img3.jpeg" alt="Huerta 3">
+  <img src="img4.jpeg" alt="Huerta 4">
+  <img src="img5.jpeg" alt="Huerta 5">
+  <img src="img6.jpeg" alt="Huerta 6">
+  <img src="img7.jpeg" alt="Huerta 7">
+  <img src="img8.jpeg" alt="Huerta 8">
+  <img src="img9.jpeg" alt="Huerta 9">
+  <img src="img10.jpeg" alt="Huerta 10">
+  <img src="img11.jpeg" alt="Huerta 11">
+  <img src="img12.jpg" alt="Huerta 11">
+  <img src="img13.jpg" alt="Huerta 11">
+  <img src="img14.jpg" alt="Huerta 11">
+  <img src="img15.jpg" alt="Huerta 11">
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+  <span class="close" id="closeBtn">&times;</span>
+  <img id="lightboxImg" src="" alt="Imagen ampliada">
+</div>
+
+<script>
+const images = document.querySelectorAll('.gallery img');
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+const closeBtn = document.getElementById('closeBtn');
+
+images.forEach(img => {
+  img.addEventListener('click', () => {
+    lightboxImg.src = img.src;
+    lightbox.style.display = 'flex';
+  });
+});
+
+closeBtn.addEventListener('click', () => {
+  lightbox.style.display = 'none';
+});
+
+lightbox.addEventListener('click', (e) => {
+  if (e.target === lightbox) {
+    lightbox.style.display = 'none';
+  }
+});
+</script>
+
+</body>
+</html>
+<section style="padding: 30px; text-align: center; background: rgba(255,255,255,0.85); margin-top: 40px;">
+  <h2 style="color: #2e7d32;">🌿 La Germinación de una Planta</h2>
+  <p style="max-width: 800px; margin: 0 auto 20px; text-align: justify;">
+    En este video titulado <strong>“La germinación | ¿Cómo crece una planta?”</strong> se explica de manera clara y didáctica el proceso mediante el cual una semilla da origen a una nueva planta. 
+    A través de imágenes y ejemplos, se muestra cómo la semilla absorbe agua, rompe su cubierta y comienza a desarrollar raíces, tallo y hojas. 
+    Este contenido refuerza el aprendizaje de los estudiantes sobre el ciclo de vida de las plantas y su importancia dentro del proyecto de huerta escolar.
+  </p>
+  <video controls style="width:90%; max-width:800px; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.4);">
+    <source src="germinacion.mp4" type="video/mp4">
+    Tu navegador no soporta la reproducción de video.
+  </video>
+</section>
+<footer style="background: linear-gradient(90deg, #4CAF50, #81C784, #A5D6A7); color: #fff; text-align: center; padding: 15px; margin-top: 40px; font-weight: bold; border-radius: 8px 8px 0 0;">
+  <p>Yilder Rodríguez · Angelo De Vita Ariza · Yeidy Jiménez · Ledia Zais · Dewis Agudelo · Louisse Feria</p>
+  <p style="font-size: 0.9em;">Institución Educativa Francisco Arango — Proyecto de Huerta Escolar 🌿</p>
+</footer>
